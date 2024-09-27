@@ -1,5 +1,4 @@
 # Contents
-***
 1. [Installation](https://github.com/adinasurya/Practice/wiki/ZAP#installation)
 2. [Configuration](https://github.com/adinasurya/Practice/wiki/ZAP#confuguration)
 3. [Implementation](https://github.com/adinasurya/Practice/wiki/ZAP#implementation)
