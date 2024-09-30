@@ -1,5 +1,5 @@
 # What is ZAP?
-Zed Attack Proxy(ZAP) is, the world's most wifely used, free and open-source security scanner used to identify vulnerabilities in web applications.It simulates various attacks and helps security professionals in automation of security testing in development and deployment phases.
+Zed Attack Proxy(ZAP) is world's most wifely used free and open-source security scanner used to identify vulnerabilities in web applications.It simulates various attacks and helps security professionals in automation of security testing in development and deployment phases.
 # Contents
 1. [Installation](https://github.com/adinasurya/Practice/wiki/ZAP#installation)
 2. [Configuration](https://github.com/adinasurya/Practice/wiki/ZAP#confuguration)
